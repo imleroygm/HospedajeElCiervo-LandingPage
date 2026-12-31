@@ -123,18 +123,6 @@ footer ul{display:flex;flex-wrap:wrap;gap:1.2rem;list-style:none;margin:2rem 0 1
 /* Diálogos */
 dialog{margin:auto;border:0;color:var(--text-main)}
 dialog::backdrop{background:rgba(10,20,14,.78)}
-#modal{width:min(520px,100% - 1.5rem);max-height:92dvh;border-radius:18px;background:var(--bg-main)}
-#form{padding:1.5rem;display:grid;gap:.9rem}
-.top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.x{width:44px;height:44px;border:0;border-radius:50%;background:var(--bg-soft);font-size:1.5rem;cursor:pointer;color:var(--brand)}
-fieldset{border:0;display:flex;flex-wrap:wrap;gap:.5rem}
-legend,label{font-weight:600;font-size:.88rem}legend{margin-bottom:.4rem}
-.chip input{position:absolute;opacity:0}
-.chip span{display:block;border:1.5px solid var(--brand);border-radius:99px;padding:.5rem 1rem;cursor:pointer;font-weight:500}
-.chip input:checked+span{background:var(--brand);color:var(--white)}
-.chip input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
-label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem;padding:.7rem .8rem;border:1px solid #C9C2B2;border-radius:12px;background:var(--white);font:400 1rem Inter,sans-serif;color:inherit}
-.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.9rem}
 #box{background:transparent;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh}
 #box[open]{display:grid;place-items:center}
 #big{max-width:92vw;max-height:80dvh;object-fit:contain}
@@ -166,7 +154,7 @@ label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem
 <li><a href="#faq">FAQ</a></li>
 </ul></nav>
 <div class="actions">
-<button class="btn solid" data-quote aria-haspopup="dialog">Cotizar</button>
+<a class="btn solid" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Cotizar</a>
 <button id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">☰</button>
 </div>
 </div>
@@ -179,7 +167,7 @@ label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem
 <h1>Tu descanso privado entre bosque y fauna en la entrada de Contulmo</h1>
 <p class="sub">Tranquilidad a minutos del Lago Lanalhue y prácticamente en el centro. Alojamiento para familias, parejas y grupos, además de espacios para eventos y capacitaciones.</p>
 <div class="row">
-<button class="btn wa" data-quote aria-haspopup="dialog">Consultar disponibilidad por WhatsApp</button>
+<a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Consultar disponibilidad por WhatsApp</a>
 <a class="btn line" href="#atractivos">Cómo llegar</a>
 </div>
 <p class="trust">★ 5,0 en Google (61 reseñas) · Acceso pavimentado · Estacionamiento amplio</p>
@@ -234,8 +222,8 @@ label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem
 <button class="ph" data-alt="Vista del hospedaje" aria-label="Ampliar foto 1"><img src="/img/galeria-01.webp" alt="Vista del hospedaje" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
 <button class="ph" data-alt="Alojamiento amoblado" aria-label="Ampliar foto 2"><img src="/img/galeria-02.webp" alt="Alojamiento amoblado" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
 <button class="ph" data-alt="Espacio de descanso" aria-label="Ampliar foto 3"><img src="/img/galeria-03.webp" alt="Espacio de descanso" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Bosque y áreas exteriores" aria-label="Ampliar foto 4"><img src="/img/galeria-04.webp" alt="Bosque y áreas exteriores" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Fauna del recinto" aria-label="Ampliar foto 5"><img src="/img/galeria-05.webp" alt="Fauna del recinto" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Jardín y áreas exteriores del recinto" aria-label="Ampliar foto 4"><img src="/img/galeria-04.webp" alt="Jardín y áreas exteriores del recinto" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Habitación familiar equipada" aria-label="Ampliar foto 5"><img src="/img/galeria-05.webp" alt="Habitación familiar equipada" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
 <button class="ph" data-alt="Sala de eventos y capacitaciones" aria-label="Ampliar foto 6"><img src="/img/galeria-06.webp" alt="Sala de eventos y capacitaciones" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
 </div>
 </div>
@@ -253,8 +241,8 @@ label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem
 <p><strong>Basado en 61 reseñas reales en Google</strong></p>
 <p class="muted">Conoce la experiencia de quienes ya se han quedado en <span class="notranslate" translate="no">Hospedaje El Ciervo</span> o comparte tu opinión después de tu visita.</p>
 <div class="row">
-<a class="btn solid" href="https://maps.app.goo.gl/2vssDmUWWZruiv2CA" target="_blank" rel="noopener noreferrer">Ver reseñas en Google</a>
-<a class="btn line" href="https://maps.app.goo.gl/2vssDmUWWZruiv2CA" target="_blank" rel="noopener noreferrer">Dejar una reseña</a>
+<a class="btn solid" href="https://search.google.com/local/reviews?placeid=ChIJQ3ocBGJkapYRXLHVZ9TfCiA" target="_blank" rel="noopener noreferrer">Ver reseñas en Google</a>
+<a class="btn line" href="https://search.google.com/local/writereview?placeid=ChIJQ3ocBGJkapYRXLHVZ9TfCiA" target="_blank" rel="noopener noreferrer">Dejar una reseña</a>
 </div>
 </div>
 </div>
@@ -297,7 +285,7 @@ label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem
 <div class="wrap">
 <h2>¿Listo para desconectarte en Contulmo?</h2>
 <p>Cuéntanos cuándo quieres venir y te respondemos por WhatsApp con la disponibilidad.</p>
-<button class="btn wa" data-quote aria-haspopup="dialog">Cotizar ahora por WhatsApp</button>
+<a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Cotizar ahora por WhatsApp</a>
 </div>
 </section>
 </main>
@@ -313,27 +301,9 @@ label input,label textarea{display:block;width:100%;min-width:0;margin-top:.3rem
 </div>
 </footer>
 
-<button class="btn wa float" data-quote aria-haspopup="dialog" aria-label="Consultar por WhatsApp">
+<a class="btn wa float" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.3A9 9 0 1 0 12 3z"/><path d="M8.5 8.5c0 4 3 7 7 7l1-1.800-2.300-1-1 1c-1.500-.6-2.400-1.500-3-3l1-1-1-2.200z"/></svg>
-</button>
-
-<dialog id="modal" aria-labelledby="mt">
-<form id="form">
-<div class="top"><h2 id="mt" style="font-size:1.5rem;margin:0">Consulta por WhatsApp</h2><button type="button" class="x" data-close aria-label="Cerrar">×</button></div>
-<fieldset><legend>Tipo de consulta</legend>
-<label class="chip"><input type="radio" name="tipo" value="Alojamiento" checked required><span>Alojamiento</span></label>
-<label class="chip"><input type="radio" name="tipo" value="Evento, reunión o capacitación"><span>Evento, reunión o capacitación</span></label>
-</fieldset>
-<label>Tu nombre<input name="nombre" autocomplete="name"></label>
-<div class="pair">
-<label>Fecha de llegada<input type="date" name="llegada"></label>
-<label>Fecha de salida<input type="date" name="salida"></label>
-</div>
-<label>Cantidad de personas<input type="number" name="personas" min="1" step="1" inputmode="numeric"></label>
-<label>Mensaje adicional<textarea name="mensaje" rows="3"></textarea></label>
-<button class="btn wa">Enviar por WhatsApp</button>
-</form>
-</dialog>
+</a>
 
 <dialog id="box" aria-label="Visor de fotos">
 <button class="x close" data-close aria-label="Cerrar visor">×</button>
@@ -360,36 +330,6 @@ menu.onclick = () => setMenu(!nav.classList.contains('open'));
 nav.onclick = e => { if (e.target.closest('a')) setMenu(false); };
 addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
 
-// Modal de cotización
-const modal = $('#modal'), form = $('#form'), {llegada, salida} = form.elements;
-$$('[data-quote]').forEach(b => b.onclick = () => {
-  const d = new Date();
-  llegada.min = new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-  salida.min = llegada.value || llegada.min;
-  setMenu(false);
-  modal.showModal();
-});
-llegada.onchange = () => {
-  salida.min = llegada.value || llegada.min;
-  if (salida.value && salida.value < salida.min) salida.value = '';
-};
-const fecha = v => v.split('-').reverse().join('/');
-form.onsubmit = e => {
-  e.preventDefault();
-  const f = Object.fromEntries(new FormData(form));
-  const text = [
-    'Hola, quiero hacer una consulta a Hospedaje El Ciervo.',
-    `Tipo de consulta: ${f.tipo}`,
-    f.nombre.trim() && `Nombre: ${f.nombre.trim()}`,
-    f.llegada && `Llegada: ${fecha(f.llegada)}`,
-    f.salida && `Salida: ${fecha(f.salida)}`,
-    f.personas && `Personas: ${f.personas}`,
-    f.mensaje.trim() && `Mensaje: ${f.mensaje.trim()}`
-  ].filter(Boolean).join('\n');
-  window.open(`https://wa.me/56996997063?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
-  modal.close();
-};
-
 // Lightbox
 const box = $('#box'), big = $('#big'), cap = $('#cap'), shots = $$('.gallery button');
 let i = 0;
@@ -408,8 +348,8 @@ box.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') show(i + 1);
 });
 
-// Cierre de diálogos: botón X y clic fuera (Escape es nativo)
-[modal, box].forEach(d => d.addEventListener('click', e => {
+// Cierre del visor: botón X y clic fuera (Escape es nativo)
+[box].forEach(d => d.addEventListener('click', e => {
   if (e.target === d || e.target.closest('[data-close]')) d.close();
 }));
 
