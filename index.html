@@ -86,8 +86,7 @@ nav a{display:block;padding:.75rem 0}}
 .gallery button{border:0;padding:0;cursor:zoom-in;border-radius:14px}
 .gallery button:first-child,.gallery button:last-child{grid-column:span 2}
 .gallery img{transition:transform .5s}.gallery button:hover img{transform:scale(1.06)}
-@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.gallery button:first-child{grid-area:span 2/span 2}.gallery button:last-child{grid-column:1/-1}}
-/* Reseñas */
+@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.gallery button:first-child{grid-area:span 2/span 2}.gallery button:last-child{grid-column:1/-1;grid-row:span 2}.gallery button:last-child img{object-position:center 65%}}
 .review{max-width:720px;margin:auto;background:var(--white);border-radius:18px;padding:clamp(2rem,6vw,3.5rem) 1.5rem;text-align:center;box-shadow:0 14px 40px rgba(31,53,40,.08)}
 .stars{display:flex;justify-content:center;align-items:center;gap:.25rem;color:#E7A928}
 .stars svg{width:28px;height:28px}
