@@ -136,8 +136,10 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 #cap{position:absolute;bottom:1rem;left:1rem;right:1rem;color:var(--white);text-align:center}
 #box .x{position:absolute}.close{top:1rem;right:1rem}.prev{left:.6rem}.next{right:.6rem}.prev,.next{bottom:4rem}
 .js .reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease-out,transform .65s ease-out}
-.js .reveal.in{opacity:1;transform:none}
+.js .reveal.above{transform:translateY(-20px)}
+.js .reveal.in{opacity:1;transform:none;transition-delay:var(--d,0s)}
 .js .gallery button.reveal{transform:translateY(20px) scale(.98)}
+.js .gallery button.reveal.above{transform:translateY(-20px) scale(.98)}
 .js .gallery button.reveal.in{transform:translateY(0) scale(1)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.js .reveal{opacity:1;transform:none}}
 </style>
@@ -406,19 +408,14 @@ qs.forEach(q => q.onclick = () => {
 // Aparición progresiva al hacer scroll
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const items = $$('.ph.about, #lugar .two > div:not(.ph), .card, .gallery button, .review, .places li, iframe, .item, .cta .wrap');
-  const io = new IntersectionObserver(list => list.forEach(({isIntersecting, target}) => {
-    if (!isIntersecting) return;
-    io.unobserve(target);
-    target.classList.add('in');
-    // Al terminar, se limpia para no afectar otras transiciones
-    setTimeout(() => {
-      target.classList.remove('reveal', 'in');
-      target.style.transitionDelay = '';
-    }, 700 + parseFloat(target.style.transitionDelay));
-  }), {threshold: 0.08, rootMargin: '0px 0px -30px 0px'});
+  const io = new IntersectionObserver(list => list.forEach(e => {
+    e.target.classList.toggle('in', e.isIntersecting);
+    // Lo que sale por arriba se desplaza hacia arriba: evita parpadeos en el borde
+    e.target.classList.toggle('above', !e.isIntersecting && e.boundingClientRect.top < 0);
+  }), {threshold: 0.05, rootMargin: '0px 0px -20px 0px'});
   items.forEach(el => {
     const n = items.filter(x => x.parentElement === el.parentElement).indexOf(el);
-    el.style.transitionDelay = `${Math.min(n, 6) * 70}ms`;
+    el.style.setProperty('--d', `${Math.min(n, 6) * 70}ms`);
     el.classList.add('reveal');
     io.observe(el);
   });
