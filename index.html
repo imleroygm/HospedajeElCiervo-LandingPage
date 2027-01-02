@@ -3,25 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hospedaje El Ciervo | Alojamiento en Contulmo, Biobío</title>
+<title>Hostal El Ciervo | Alojamiento en Contulmo, Biobío</title>
 <meta name="description" content="Alojamiento en la entrada de Contulmo, a 10 minutos del Lago Lanalhue. Entorno privado con bosque, estacionamiento y sala de eventos. Cotiza por WhatsApp.">
-<link rel="canonical" href="https://www.hospedajeelciervo.cl/">
+<link rel="canonical" href="https://www.hostalelciervo.cl/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
-<meta property="og:title" content="Hospedaje El Ciervo | Contulmo">
+<meta property="og:title" content="Hostal El Ciervo | Contulmo">
 <meta property="og:description" content="Descanso privado entre bosque y fauna en la entrada de Contulmo.">
-<meta property="og:image" content="https://www.hospedajeelciervo.cl/img/hero.webp">
-<meta property="og:url" content="https://www.hospedajeelciervo.cl/">
+<meta property="og:image" content="https://www.hostalelciervo.cl/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.hostalelciervo.cl/img/og-image.jpg">
+<link rel="preload" as="image" href="/img/hero.webp">
+<meta property="og:url" content="https://www.hostalelciervo.cl/">
 <meta name="theme-color" content="#1F3528">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%231F3528' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M18 22C9 20 8 13 9 6M11 14 4 11M15 20l1-9M30 22c9-2 10-9 9-16M37 14l7-3M33 20l-1-9M18 22h12l-3 17-3 4-3-4z'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Hospedaje El Ciervo","url":"https://www.hospedajeelciervo.cl/","image":"https://www.hospedajeelciervo.cl/img/hero.webp","telephone":"+56996997063","address":{"@type":"PostalAddress","streetAddress":"Los Notros 80","addressLocality":"Contulmo","addressRegion":"Región del Biobío","addressCountry":"CL"},"geo":{"@type":"GeoCoordinates","latitude":-38.0087733,"longitude":-73.2294897},"hasMap":"https://maps.app.goo.gl/2vssDmUWWZruiv2CA"}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Hostal El Ciervo","alternateName":"Hospedaje El Ciervo","description":"Hostal privado con bosque, estacionamiento amplio y sala de eventos en la entrada de Contulmo, a 10 minutos del Lago Lanalhue.","url":"https://www.hostalelciervo.cl/","image":"https://www.hostalelciervo.cl/img/hero.webp","telephone":"+56996997063","address":{"@type":"PostalAddress","streetAddress":"Los Notros 80","addressLocality":"Contulmo","addressRegion":"Región del Biobío","addressCountry":"CL"},"geo":{"@type":"GeoCoordinates","latitude":-38.0087733,"longitude":-73.2294897},"hasMap":"https://maps.app.goo.gl/2vssDmUWWZruiv2CA"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg-main:#F9F7F3;--bg-soft:#EFECE4;--brand:#1F3528;--brand-light:#2E4D3B;--accent:#9C6B3B;--text-main:#232623;--text-muted:#5F655F;--whatsapp:#25D366;--whatsapp-hover:#1FB855;--white:#FFFFFF}
+:root{--bg-main:#F9F7F3;--bg-soft:#EFECE4;--brand:#1F3528;--brand-light:#2E4D3B;--accent:#82562D;--text-main:#232623;--text-muted:#5F655F;--whatsapp:#25D366;--whatsapp-hover:#1FB855;--white:#FFFFFF}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-padding-top:76px}
 section:focus,main:focus{outline:none}
@@ -134,7 +139,13 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 #box[open]{display:grid;place-items:center}
 #big{max-width:92vw;max-height:80dvh;object-fit:contain}
 #cap{position:absolute;bottom:1rem;left:1rem;right:1rem;color:var(--white);text-align:center}
-#box .x{position:absolute}.close{top:1rem;right:1rem}.prev{left:.6rem}.next{right:.6rem}.prev,.next{bottom:4rem}
+.x{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(21,37,28,.75);color:#FFFFFF;font-size:1.9rem;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px);transition:background .2s,transform .2s}
+.x:hover{background:rgba(31,53,40,.95);transform:scale(1.06)}
+.close{position:fixed;top:1rem;right:1rem;z-index:3}
+.prev,.next{position:fixed;top:50%;bottom:auto;transform:translateY(-50%);z-index:3}
+.prev:hover,.next:hover{transform:translateY(-50%) scale(1.06)}
+.prev{left:1rem}.next{right:1rem}
+@media(max-width:600px){.x{width:46px;height:46px}.prev{left:.6rem}.next{right:.6rem}}
 .js .reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease-out,transform .65s ease-out}
 .js .reveal.above{transform:translateY(-20px)}
 .js .reveal.in{opacity:1;transform:none;transition-delay:var(--d,0s)}
@@ -156,7 +167,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 
 <header id="header">
 <div class="wrap bar">
-<a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#deer"/></svg><span class="notranslate" translate="no">Hospedaje El Ciervo</span></a>
+<a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#deer"/></svg><span class="notranslate" translate="no">Hostal El Ciervo</span></a>
 <nav id="nav" aria-label="Principal"><ul>
 <li><a href="#lugar">El Lugar</a></li>
 <li><a href="#servicios">Servicios</a></li>
@@ -165,7 +176,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <li><a href="#faq">FAQ</a></li>
 </ul></nav>
 <div class="actions">
-<a class="btn solid" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Cotizar</a>
+<a class="btn solid" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20en%20Hostal%20El%20Ciervo." target="_blank" rel="noopener noreferrer">Cotizar</a>
 <button id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span aria-hidden="true">☰</span></button>
 </div>
 </div>
@@ -178,7 +189,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <h1>Tu descanso privado entre bosque y fauna en la entrada de Contulmo</h1>
 <p class="sub">Tranquilidad a minutos del Lago Lanalhue y prácticamente en el centro. Alojamiento para familias, parejas y grupos, además de espacios para eventos y capacitaciones.</p>
 <div class="row">
-<a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Consultar disponibilidad por WhatsApp</a>
+<a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20en%20Hostal%20El%20Ciervo." target="_blank" rel="noopener noreferrer">Consultar disponibilidad por WhatsApp</a>
 <a class="btn line" href="#atractivos">Cómo llegar</a>
 </div>
 <p class="trust"><span class="t-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>5,0 en Google (61 reseñas) · Acceso pavimentado · Estacionamiento amplio</p>
@@ -187,7 +198,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 
 <section id="lugar">
 <div class="wrap two">
-<div class="ph about" data-alt="Entorno natural del hospedaje"><img src="/img/entorno.webp" alt="Entorno natural del hospedaje" loading="lazy" onerror="this.parentElement.classList.add('fail')"></div>
+<div class="ph about" data-alt="Patio con pasto, cabaña y bosque en Contulmo"><img src="/img/entorno.webp" alt="Patio con pasto, cabaña y bosque en Contulmo" loading="lazy" onerror="this.parentElement.classList.add('fail')"></div>
 <div>
 <p class="label">Sobre nosotros</p>
 <h2>Naturaleza privada a pasos del centro</h2>
@@ -230,12 +241,12 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <div class="wrap">
 <div class="head"><h2 id="gal">Así se vive la estadía</h2></div>
 <div class="gallery">
-<button class="ph" data-alt="Vista del hospedaje" aria-label="Ampliar foto 1"><img src="/img/galeria-01.webp" alt="Vista del hospedaje" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Alojamiento amoblado" aria-label="Ampliar foto 2"><img src="/img/galeria-02.webp" alt="Alojamiento amoblado" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Espacio de descanso" aria-label="Ampliar foto 3"><img src="/img/galeria-03.webp" alt="Espacio de descanso" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Jardín y áreas exteriores del recinto" aria-label="Ampliar foto 4"><img src="/img/galeria-04.webp" alt="Jardín y áreas exteriores del recinto" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Habitación familiar equipada" aria-label="Ampliar foto 5"><img src="/img/galeria-05.webp" alt="Habitación familiar equipada" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
-<button class="ph" data-alt="Sala de eventos y capacitaciones" aria-label="Ampliar foto 6"><img src="/img/galeria-06.webp" alt="Sala de eventos y capacitaciones" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Cabañas y jardín de Hostal El Ciervo en Contulmo" aria-label="Ampliar foto 1"><img src="/img/galeria-01.webp" alt="Cabañas y jardín de Hostal El Ciervo en Contulmo" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Habitación matrimonial con muro verde en Hostal El Ciervo" aria-label="Ampliar foto 2"><img src="/img/galeria-02.webp" alt="Habitación matrimonial con muro verde en Hostal El Ciervo" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Habitación amplia en madera con comedor cerca del Lago Lanalhue" aria-label="Ampliar foto 3"><img src="/img/galeria-03.webp" alt="Habitación amplia en madera con comedor cerca del Lago Lanalhue" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Jardín circular con rosas y áreas verdes en Contulmo" aria-label="Ampliar foto 4"><img src="/img/galeria-04.webp" alt="Jardín circular con rosas y áreas verdes en Contulmo" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Habitación familiar equipada en madera en Hostal El Ciervo" aria-label="Ampliar foto 5"><img src="/img/galeria-05.webp" alt="Habitación familiar equipada en madera en Hostal El Ciervo" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
+<button class="ph" data-alt="Sala de eventos y capacitaciones en madera en Contulmo" aria-label="Ampliar foto 6"><img src="/img/galeria-06.webp" alt="Sala de eventos y capacitaciones en madera en Contulmo" loading="lazy" onerror="this.parentElement.classList.add('fail')"></button>
 </div>
 </div>
 </section>
@@ -250,7 +261,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 </div>
 <div class="score">5,0 <small>/ 5,0</small></div>
 <p><strong>Basado en 61 reseñas reales en Google</strong></p>
-<p class="muted">Conoce la experiencia de quienes ya se han quedado en <span class="notranslate" translate="no">Hospedaje El Ciervo</span> o comparte tu opinión después de tu visita.</p>
+<p class="muted">Conoce la experiencia de quienes ya se han quedado en <span class="notranslate" translate="no">Hostal El Ciervo</span> o comparte tu opinión después de tu visita.</p>
 <div class="row">
 <a class="btn solid" href="https://search.google.com/local/reviews?placeid=ChIJQ3ocBGJkapYRXLHVZ9TfCiA" target="_blank" rel="noopener noreferrer">Ver reseñas en Google</a>
 <a class="btn line" href="https://search.google.com/local/writereview?placeid=ChIJQ3ocBGJkapYRXLHVZ9TfCiA" target="_blank" rel="noopener noreferrer">Dejar una reseña</a>
@@ -299,7 +310,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <div class="wrap">
 <h2>¿Listo para desconectarte en Contulmo?</h2>
 <p>Cuéntanos cuándo quieres venir y te respondemos por WhatsApp con la disponibilidad.</p>
-<a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Cotizar ahora por WhatsApp</a>
+<a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20en%20Hostal%20El%20Ciervo." target="_blank" rel="noopener noreferrer">Cotizar ahora por WhatsApp</a>
 </div>
 </section>
 </main>
@@ -307,15 +318,15 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <footer>
 <div class="wrap">
 <div class="foot">
-<a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#deer"/></svg><span class="notranslate" translate="no">Hospedaje El Ciervo</span></a>
+<a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#deer"/></svg><span class="notranslate" translate="no">Hostal El Ciervo</span></a>
 <address style="font-style:normal">Los Notros 80, Contulmo, Región del Biobío, Chile<br>WhatsApp: <a href="https://wa.me/56996997063" target="_blank" rel="noopener noreferrer">+56 9 9699 7063</a><br><a href="tel:+56996997063">Llamar: +56 9 9699 7063</a></address>
 </div>
 <ul><li><a href="#lugar">El Lugar</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#resenas">Reseñas</a></li><li><a href="#atractivos">Atractivos</a></li><li><a href="#faq">FAQ</a></li></ul>
-<p>© 2026 <span class="notranslate" translate="no">Hospedaje El Ciervo</span> · hospedajeelciervo.cl</p>
+<p>© 2026 <span class="notranslate" translate="no">Hostal El Ciervo</span> · hostalelciervo.cl</p>
 </div>
 </footer>
 
-<a class="btn wa float" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
+<a class="btn wa float" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20en%20Hostal%20El%20Ciervo." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.3A9 9 0 1 0 12 3z"/><path d="M8.5 8.5c0 4 3 7 7 7l1-1.800-2.300-1-1 1c-1.500-.6-2.400-1.500-3-3l1-1-1-2.200z"/></svg>
 </a>
 
