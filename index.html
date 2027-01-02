@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hospedaje El Ciervo | Alojamiento en Contulmo, Biobío</title>
 <meta name="description" content="Alojamiento en la entrada de Contulmo, a 10 minutos del Lago Lanalhue. Entorno privado con bosque, estacionamiento y sala de eventos. Cotiza por WhatsApp.">
-<link rel="canonical" href="https://hospedajeelciervo.cl/">
+<link rel="canonical" href="https://www.hospedajeelciervo.cl/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:title" content="Hospedaje El Ciervo | Contulmo">
 <meta property="og:description" content="Descanso privado entre bosque y fauna en la entrada de Contulmo.">
-<meta property="og:image" content="https://hospedajeelciervo.cl/img/hero.webp">
-<meta property="og:url" content="https://hospedajeelciervo.cl/">
+<meta property="og:image" content="https://www.hospedajeelciervo.cl/img/hero.webp">
+<meta property="og:url" content="https://www.hospedajeelciervo.cl/">
 <meta name="theme-color" content="#1F3528">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%231F3528' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M18 22C9 20 8 13 9 6M11 14 4 11M15 20l1-9M30 22c9-2 10-9 9-16M37 14l7-3M33 20l-1-9M18 22h12l-3 17-3 4-3-4z'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Hospedaje El Ciervo","url":"https://hospedajeelciervo.cl/","image":"https://hospedajeelciervo.cl/img/hero.webp","telephone":"+56996997063","address":{"@type":"PostalAddress","streetAddress":"Los Notros 80","addressLocality":"Contulmo","addressRegion":"Región del Biobío","addressCountry":"CL"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","bestRating":"5","ratingCount":61},"hasMap":"https://maps.app.goo.gl/2vssDmUWWZruiv2CA"}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Hospedaje El Ciervo","url":"https://www.hospedajeelciervo.cl/","image":"https://www.hospedajeelciervo.cl/img/hero.webp","telephone":"+56996997063","address":{"@type":"PostalAddress","streetAddress":"Los Notros 80","addressLocality":"Contulmo","addressRegion":"Región del Biobío","addressCountry":"CL"},"geo":{"@type":"GeoCoordinates","latitude":-38.0087733,"longitude":-73.2294897},"hasMap":"https://maps.app.goo.gl/2vssDmUWWZruiv2CA"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +23,8 @@
 <style>
 :root{--bg-main:#F9F7F3;--bg-soft:#EFECE4;--brand:#1F3528;--brand-light:#2E4D3B;--accent:#9C6B3B;--text-main:#232623;--text-muted:#5F655F;--whatsapp:#25D366;--whatsapp-hover:#1FB855;--white:#FFFFFF}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-padding-top:76px}
+section:focus{outline:none}
 body{font-family:Inter,system-ui,sans-serif;background:var(--bg-main);color:var(--text-main);line-height:1.65}
 body:has(dialog[open]){overflow:hidden}
 h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;text-wrap:balance}
@@ -66,7 +67,8 @@ nav a{display:block;padding:.75rem 0}}
 .pill{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:.35rem 1rem;font-size:.85rem;margin-bottom:1.4rem}
 .hero h1{font-size:clamp(2.3rem,6vw,4.3rem);max-width:17ch}
 .hero .sub{max-width:56ch;margin:1.3rem 0 2rem;font-size:1.1rem}
-.trust{margin-top:2.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.25);font-size:.9rem}
+.trust{margin-top:2.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.25);font-size:1.05rem;font-weight:500}
+.t-stars{color:#F5C542;font-size:1.25rem;letter-spacing:2px;vertical-align:-1px;margin-right:.35rem}
 /* Layouts */
 .two{display:grid;gap:3rem;align-items:center}
 @media(min-width:860px){.two{grid-template-columns:1fr 1fr;gap:4.5rem}}
@@ -87,6 +89,7 @@ nav a{display:block;padding:.75rem 0}}
 .gallery button:first-child,.gallery button:last-child{grid-column:span 2}
 .gallery img{transition:transform .5s}.gallery button:hover img{transform:scale(1.06)}
 @media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.gallery button:first-child{grid-area:span 2/span 2}.gallery button:last-child{grid-column:1/-1;grid-row:span 2}.gallery button:last-child img{object-position:center 65%}}
+/* Reseñas */
 .review{max-width:720px;margin:auto;background:var(--white);border-radius:18px;padding:clamp(2rem,6vw,3.5rem) 1.5rem;text-align:center;box-shadow:0 14px 40px rgba(31,53,40,.08)}
 .stars{display:flex;justify-content:center;align-items:center;gap:.25rem;color:#E7A928}
 .stars svg{width:28px;height:28px}
@@ -129,7 +132,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 #box .x{position:absolute}.close{top:1rem;right:1rem}.prev{left:.6rem}.next{right:.6rem}.prev,.next{bottom:4rem}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .js .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .reveal{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -169,7 +172,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <a class="btn wa" href="https://wa.me/56996997063?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20una%20estad%C3%ADa%20con%20ustedes." target="_blank" rel="noopener noreferrer">Consultar disponibilidad por WhatsApp</a>
 <a class="btn line" href="#atractivos">Cómo llegar</a>
 </div>
-<p class="trust">★ 5,0 en Google (61 reseñas) · Acceso pavimentado · Estacionamiento amplio</p>
+<p class="trust"><span class="t-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>5,0 en Google (61 reseñas) · Acceso pavimentado · Estacionamiento amplio</p>
 </div>
 </section>
 
@@ -262,7 +265,10 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <div>
 <iframe title="Mapa de ubicación en Contulmo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Hostal+El+Ciervo,+Los+Notros+80,+Contulmo,+Chile&output=embed"></iframe>
 <p class="addr">Los Notros 80, entrada de Contulmo (frente al Estadio) · Camino 100% pavimentado</p>
+<div class="row">
 <a class="btn solid" href="https://maps.app.goo.gl/2vssDmUWWZruiv2CA" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+<a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=-38.0087733,-73.2294897" target="_blank" rel="noopener noreferrer">Cómo llegar con GPS</a>
+</div>
 </div>
 </div>
 </section>
@@ -293,7 +299,7 @@ dialog::backdrop{background:rgba(10,20,14,.78)}
 <div class="wrap">
 <div class="foot">
 <a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#deer"/></svg><span class="notranslate" translate="no">Hospedaje El Ciervo</span></a>
-<address style="font-style:normal">Los Notros 80, Contulmo, Región del Biobío, Chile<br>WhatsApp: <a href="https://wa.me/56996997063" target="_blank" rel="noopener noreferrer">+56 9 9699 7063</a></address>
+<address style="font-style:normal">Los Notros 80, Contulmo, Región del Biobío, Chile<br>WhatsApp: <a href="https://wa.me/56996997063" target="_blank" rel="noopener noreferrer">+56 9 9699 7063</a><br><a href="tel:+56996997063">Llamar: +56 9 9699 7063</a></address>
 </div>
 <ul><li><a href="#lugar">El Lugar</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#atractivos">Atractivos</a></li><li><a href="#resenas">Reseñas</a></li><li><a href="#faq">FAQ</a></li></ul>
 <p>© 2026 <span class="notranslate" translate="no">Hospedaje El Ciervo</span> · hospedajeelciervo.cl</p>
@@ -328,6 +334,34 @@ const setMenu = open => {
 menu.onclick = () => setMenu(!nav.classList.contains('open'));
 nav.onclick = e => { if (e.target.closest('a')) setMenu(false); };
 addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
+
+// Scroll suave en enlaces internos (950 ms, easeInOutCubic)
+let frame = 0;
+const stop = () => { cancelAnimationFrame(frame); frame = 0; };
+['wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, stop, {passive: true}));
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+$$('nav a, footer ul a, .hero a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  if (e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const hash = a.getAttribute('href'), target = $(hash);
+  if (!target) return;
+  e.preventDefault();
+  stop();
+  const from = scrollY;
+  const max = document.documentElement.scrollHeight - innerHeight;
+  const to = Math.max(0, Math.min(max, target.getBoundingClientRect().top + from - 76));
+  history.pushState(null, '', hash);
+  target.tabIndex = -1;
+  target.focus({preventScroll: true});
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return scrollTo(0, to);
+  let start;
+  const step = now => {
+    start ??= now;
+    const p = Math.min((now - start) / 950, 1);
+    scrollTo(0, from + (to - from) * ease(p));
+    if (p < 1) frame = requestAnimationFrame(step);
+  };
+  frame = requestAnimationFrame(step);
+}));
 
 // Lightbox
 const box = $('#box'), big = $('#big'), cap = $('#cap'), shots = $$('.gallery button');
